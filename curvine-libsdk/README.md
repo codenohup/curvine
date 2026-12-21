@@ -143,6 +143,12 @@ are available. For example, with the JNI and cluster setup above:
 mvn -B protobuf:compile test -Dtest=CurvineFileSystemTest
 ```
 
+### Apache Celeborn
+
+The [Spark shuffle smoke test](../build/tests/celeborn/README.md) exercises
+the Hadoop client through Celeborn's HDFS tier with a `cv://` URI. It checks
+cross-process append and read, shuffle results, placement and cleanup.
+
 ### Transparent acceleration proxies
 
 `S3aProxyFileSystem` and `CosnProxyFileSystem` let Hive/Spark/Tez jobs read
